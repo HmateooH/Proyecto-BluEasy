@@ -1,0 +1,630 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* header transparente */
+header {
+    background: transparent;
+    padding: 20px 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+}
+
+nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 3px;
+}
+
+.logo-highlight {
+    color: #50C8F5;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 1px solid transparent;
+    font-size: 11px;
+    letter-spacing: 1px;
+    transition: all 0.3s;
+    text-transform: uppercase;
+}
+
+nav a:hover,
+nav a.active {
+    border: 1px solid #50C8F5;
+    background: transparent;
+}
+
+/* hero section */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                url('../assets/images/Fondo.png');
+    background-size: cover;
+    background-position: center;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 80px 20px;
+    padding-top: 120px;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.hero-content h1 {
+    font-size: 32px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 15px 50px;
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.hero-content p {
+    font-size: 20px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 15px 50px;
+    display: inline-block;
+    white-space: nowrap;
+}
+
+/* features section con grid de 4 columnas */
+.features {
+    background: #50C8F5;
+    padding: 70px 20px;
+}
+
+.features-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 50px;
+}
+
+.feature-item {
+    text-align: center;
+    color: white;
+}
+
+.feature-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 20px;
+    display: block;
+}
+
+.feature-item h3 {
+    font-size: 16px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.feature-item p {
+    font-size: 12px;
+    line-height: 1.8;
+    font-weight: 300;
+}
+
+/* portfolio section con grid de 4 columnas */
+.portfolio {
+    padding: 70px 20px;
+    background: white;
+}
+
+.portfolio h2 {
+    text-align: left;
+    font-size: 28px;
+    margin-bottom: 50px;
+    color: #ccc;
+    text-transform: uppercase;
+    font-weight: 300;
+    letter-spacing: 3px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 20px;
+}
+
+.portfolio-filters {
+    text-align: right;
+    margin-bottom: 40px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 20px;
+}
+
+.portfolio-filters button {
+    background: transparent;
+    border: none;
+    color: #999;
+    padding: 10px 22px;
+    margin: 0 3px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.portfolio-filters button:hover,
+.portfolio-filters button.active {
+    background: #50C8F5;
+    color: white;
+    border: none;
+}
+
+.portfolio-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.portfolio-item {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 1;
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+    filter: grayscale(100%);
+}
+
+.portfolio-item:hover img {
+    transform: scale(1.05);
+    filter: grayscale(0%);
+}
+
+/* video section con grid de 2 columnas */
+.video-section {
+    background: #5a6d7a;
+    padding: 80px 20px;
+}
+
+.video-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.video-content {
+    color: white;
+}
+
+.video-content h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+    font-weight: 300;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.video-content p {
+    font-size: 12px;
+    line-height: 2;
+    margin-bottom: 20px;
+    font-weight: 300;
+}
+
+.visit-btn {
+    margin-top: 25px;
+    padding: 12px 40px;
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    cursor: pointer;
+    font-size: 11px;
+    letter-spacing: 1px;
+    transition: all 0.3s;
+    text-transform: uppercase;
+}
+
+.visit-btn:hover {
+    background: white;
+    color: #5a6d7a;
+}
+
+.video-player {
+    position: relative;
+}
+
+.video-player img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 70px;
+    height: 70px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    border: 3px solid white;
+    padding-left: 5px;
+}
+
+/* twitter seccion */
+.twitter-section {
+    background: #50C8F5;
+    padding: 70px 20px;
+    text-align: center;
+    position: relative;
+}
+
+.twitter-content {
+    max-width: 900px;
+    margin: 0 auto;
+    color: white;
+}
+
+.twitter-content h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+    font-weight: 300;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.twitter-content p {
+    font-size: 15px;
+    line-height: 1.8;
+    font-weight: 300;
+    margin: 0 auto;
+}
+
+.twitter-content a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.twitter-logo {
+    position: absolute;
+    top: 50%;
+    right: 5%;
+    transform: translateY(-50%);
+    width: 45px;
+    height: auto;
+    max-width: 50px;
+}
+
+/* about seccin con imagen de fondo */
+.about {
+    background: linear-gradient(rgba(44, 62, 80, 0.85), rgba(44, 62, 80, 0.85)), 
+                url('../assets/images/bg_whoIs.png');
+    background-size: cover;
+    background-position: center;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.about-container {
+    max-width: 700px;
+    margin: 0 auto;
+    color: white;
+}
+
+.about-container h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+    font-weight: 300;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.about-container p {
+    font-size: 12px;
+    line-height: 2;
+    margin-bottom: 20px;
+    font-weight: 300;
+}
+
+/* logos sociales centrados */
+.social-icons {
+    margin-top: 40px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+.social-icons a {
+    width: 45px;
+    height: 45px;
+    border: 2px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s;
+    overflow: hidden;
+}
+
+.social-icons a img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+
+.social-icons a:hover {
+    background: white;
+}
+
+.social-icons a:hover img {
+    filter: brightness(0) invert(0);
+}
+
+
+.testimonials {
+    background: white;
+    padding: 70px 20px;
+    position: relative;
+}
+
+.testimonials-container {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.testimonials-container h2 {
+    font-size: 24px;
+    margin-bottom: 40px;
+    color: #ddd;
+    font-weight: 300;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.testimonial-text {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #666;
+    margin-bottom: 25px;
+    font-style: italic;
+}
+
+.testimonial-author {
+    font-size: 12px;
+    color: #50C8F5;
+    font-weight: 600;
+}
+
+.testimonials-logo {
+    position: absolute;
+    bottom: 30px;
+    right: 5%;
+    width: 45px;
+    height: auto;
+    opacity: 0.3;
+}
+
+/* contact section con grid de 2 columnas */
+.contact {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('../assets/images/bg_contact.png');
+    background-size: cover;
+    background-position: center;
+    padding: 80px 20px;
+}
+
+.contact-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+}
+
+.contact-form h2 {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 35px;
+    font-weight: 300;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.contact form input,
+.contact form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(255,255,255,0.4);
+    background: transparent;
+    color: white;
+    font-size: 13px;
+}
+
+.contact form input::placeholder,
+.contact form textarea::placeholder {
+    color: rgba(255,255,255,0.5);
+}
+
+.contact form button {
+    padding: 12px 45px;
+    background: #50C8F5;
+    border: none;
+    color: white;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.3s;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.contact form button:hover {
+    background: #3ab0d9;
+}
+
+.contact-info {
+    color: white;
+    font-size: 12px;
+    line-height: 2;
+}
+
+.contact-info p {
+    margin-bottom: 20px;
+}
+
+/* footer */
+footer {
+    background: #2c3e50;
+    color: #7f8c8d;
+    text-align: center;
+    padding: 25px;
+    font-size: 11px;
+}
+
+/* responsive */
+@media (max-width: 968px) {
+    .video-container,
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .twitter-logo {
+        position: static;
+        transform: none;
+        margin: 30px auto 0;
+        display: block;
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 20px;
+        padding: 12px 30px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+        padding: 12px 30px;
+    }
+
+    .portfolio h2 {
+        text-align: center;
+    }
+
+    .portfolio-filters {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-filters button {
+        margin: 5px;
+        padding: 8px 15px;
+        font-size: 9px;
+    }
+    
+    .hero-content h1,
+    .hero-content p {
+        white-space: normal;
+    }
+
+    .social-icons {
+        gap: 10px;
+    }
+
+    .social-icons a {
+        width: 40px;
+        height: 40px;
+    }
+
+    .social-icons a img {
+        width: 18px;
+        height: 18px;
+    }
+}
